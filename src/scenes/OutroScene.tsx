@@ -63,7 +63,7 @@ export const OutroScene: React.FC = () => {
             marginBottom: 16,
           }}
         >
-          Open Source y Gratis
+          100% Open Source
         </div>
       </div>
 
@@ -100,7 +100,7 @@ export const OutroScene: React.FC = () => {
             textAlign: "center",
           }}
         >
-          github.com/chaba-ai/mcp-stm-montevideo
+          github.com/chaba11/mcp-stm-montevideo
         </div>
       </FadeIn>
 

@@ -10,19 +10,19 @@ import { ChatDemoScene } from "./scenes/ChatDemoScene";
 import { FeaturesScene } from "./scenes/FeaturesScene";
 import { OutroScene } from "./scenes/OutroScene";
 
-// 30fps, 1110 frames = 37 seconds total
+// 30fps, 1080 frames = 36 seconds total
 // Scene timing (in frames):
 // Intro:    0-120     (0-4s)
-// Chat 1:   120-420   (4-14s)   — 300 frames per conversation
-// Chat 2:   420-720   (14-24s)
-// Features: 720-930   (24-31s)
-// Outro:    930-1110  (31-37s)
+// Chat 1:   120-390   (4-13s)   — 270 frames per conversation
+// Chat 2:   390-660   (13-22s)
+// Features: 660-870   (22-29s)
+// Outro:    870-1080  (29-36s)
 
 const SCENES = {
   intro: { start: 0, duration: 120 },
-  chatDemo: { start: 120, duration: 600 },
-  features: { start: 720, duration: 210 },
-  outro: { start: 930, duration: 180 },
+  chatDemo: { start: 120, duration: 540 },
+  features: { start: 660, duration: 210 },
+  outro: { start: 870, duration: 210 },
 };
 
 const SceneTransition: React.FC<{

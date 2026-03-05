@@ -33,7 +33,7 @@ const conversations = [
       "   📍 Parada: Sarandí y Misiones",
       "   ⏰ Próximo: 14:28 (en 11 min)",
     ].join("\n"),
-    startFrame: 300,
+    startFrame: 270,
   },
 ];
 
@@ -41,9 +41,9 @@ export const ChatDemoScene: React.FC = () => {
   const frame = useCurrentFrame();
 
   const currentConvIndex =
-    conversations.findIndex((c) => frame < c.startFrame + 300) === -1
+    conversations.findIndex((c) => frame < c.startFrame + 270) === -1
       ? conversations.length - 1
-      : conversations.findIndex((c) => frame < c.startFrame + 300);
+      : conversations.findIndex((c) => frame < c.startFrame + 270);
 
   const conv = conversations[Math.min(currentConvIndex, conversations.length - 1)];
   const localFrame = frame - conv.startFrame;
